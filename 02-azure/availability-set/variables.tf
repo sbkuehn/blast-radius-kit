@@ -51,7 +51,7 @@ variable "instance_count" {
 variable "instance_size" {
   description = "VM size."
   type        = string
-  default     = "Standard_B2s"
+  default     = "Standard_B2ls_v2"
 }
 
 variable "admin_username" {
